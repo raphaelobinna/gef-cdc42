@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# GROMACS trajectory files (very large)
+*.xtc
+*.trr
+*.cpt
+*.tpr
+*.gro
+*.pdb
+*.top
+*.itp
+*.ndx
+*.xpm
+*.edr
+*.log
+*.lock
+
+# GROMACS analysis output files (can be regenerated)
+*.xvg
+*.xpm
+*.ndx
+*.log
+
+# Analysis plots (can be regenerated)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# NumPy arrays (can be large)
+*.npy
+*.npz
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+
+# Project specific - keep comparison plots directory structure but ignore contents
+comparison_plots/*.png
+comparison_plots/*.npy
+comparison_plots/*.txt
+comparison_plots/*
+
+# But keep the directory structure
+!comparison_plots/.gitkeep
+
+# Keep topology files for DCCM if needed (comment out if you want to ignore)
+# !sopE/topol.gro
+# !onco/topol.gro
+
